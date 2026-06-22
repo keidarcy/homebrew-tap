@@ -5,11 +5,11 @@
 class E1s < Formula
   desc "e1s is a terminal application to simply browsing and manage AWS ECS resources, with a focus on Fargate. Inspired by k9s."
   homepage "https://github.com/keidarcy/e1s"
-  version "2.0.0-rc.4"
+  version "2.0.0-rc.5"
 
   on_macos do
-    url "https://github.com/keidarcy/e1s/releases/download/v2.0.0-rc.4/e1s_2.0.0-rc.4_darwin_all.tar.gz"
-    sha256 "5c21d6f09003ecc7b19e75cd174a76a0c419ab85496d0eaed6b597df95e346b5"
+    url "https://github.com/keidarcy/e1s/releases/download/v2.0.0-rc.5/e1s_2.0.0-rc.5_darwin_all.tar.gz"
+    sha256 "75e1449e3e03754fb6cbd62d74671628eacf885dd20597abc23d0f38760dc51d"
 
     define_method(:install) do
       bin.install "e1s"
@@ -18,15 +18,15 @@ class E1s < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/keidarcy/e1s/releases/download/v2.0.0-rc.4/e1s_2.0.0-rc.4_linux_amd64.tar.gz"
-      sha256 "4f12c6e6049cd3eedfd907c49d7d639c6dcf3335d438ff3faba0c5a3ba346d3d"
+      url "https://github.com/keidarcy/e1s/releases/download/v2.0.0-rc.5/e1s_2.0.0-rc.5_linux_amd64.tar.gz"
+      sha256 "fb2243933294fc0fd0281ce754d58c65a0e6a379fa7966c2a8970df23e8bf554"
       define_method(:install) do
         bin.install "e1s"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/keidarcy/e1s/releases/download/v2.0.0-rc.4/e1s_2.0.0-rc.4_linux_arm64.tar.gz"
-      sha256 "e68b819830d114154fcff500c3b828e941dca83367d0bda1cb6ae6aa689d83a4"
+      url "https://github.com/keidarcy/e1s/releases/download/v2.0.0-rc.5/e1s_2.0.0-rc.5_linux_arm64.tar.gz"
+      sha256 "534a08fbbc1ef8da736f2bea9d7559d0be7d9a521f9c4c87ed74a484aa20a8da"
       define_method(:install) do
         bin.install "e1s"
       end
