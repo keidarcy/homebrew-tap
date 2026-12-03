@@ -5,11 +5,11 @@
 class E1s < Formula
   desc "e1s is a terminal application to simply browsing and manage AWS ECS resources, with a focus on Fargate. Inspired by k9s."
   homepage "https://github.com/keidarcy/e1s"
-  version "2.0.0"
+  version "2.1.0"
 
   on_macos do
-    url "https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_darwin_all.tar.gz"
-    sha256 "5eaad3cde6c70ca943feabbd4018c20aa9c261fdd3fcd207dd340052babb3d5b"
+    url "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_darwin_all.tar.gz"
+    sha256 "2fe23d486b0a17fe476a3cfc9b327c0379e5392c223ce45f94549b4f7c1be43c"
 
     define_method(:install) do
       bin.install "e1s"
@@ -18,15 +18,15 @@ class E1s < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_linux_amd64.tar.gz"
-      sha256 "628617a21bdb800e5c1ad5c74957a75bbafcbda37ca6afc630a79673821d4132"
+      url "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_linux_amd64.tar.gz"
+      sha256 "4c74ce92874647a8b89ca596505d9f846bbbd180e741ada536f758f853111d48"
       define_method(:install) do
         bin.install "e1s"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/keidarcy/e1s/releases/download/v2.0.0/e1s_2.0.0_linux_arm64.tar.gz"
-      sha256 "be2210baffa0d40dc43e29694d6220a57dbb82994fb68b721ea03b677969a702"
+      url "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_linux_arm64.tar.gz"
+      sha256 "7b88b119b38801f76c7ced105ca45952bb9fe8e1b06578235611b847ec352383"
       define_method(:install) do
         bin.install "e1s"
       end
